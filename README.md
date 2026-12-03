@@ -55,8 +55,6 @@ Specific models, image dimensions, hyperparameters, and the final number of clas
 | Presentation preparation | 3 |
 | **Total** | **55** |
 
-These are initial estimates for the full course project and may be updated as the work progresses.
-
 ## 7. Expected Deliverables
 
 - **Assignment 1:** Project proposal, dataset plan, research references, and estimated work schedule.
