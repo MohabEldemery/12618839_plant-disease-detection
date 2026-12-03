@@ -1,8 +1,7 @@
 [README_Plant_Disease_Detection_12618839.md](https://github.com/user-attachments/files/33941933/README_Plant_Disease_Detection_12618839.md)
 # Plant Disease Detection Using Deep Learning
 
-**Course:** Applied Deep Learning  
-**Assignment:** 1 – Initiate  
+**Course:** Applied Deep Learning   
 **Matriculation Number:** 12618839  
 **Student Name:** Mohab Osama Hassan Hassanin Eldemery  
 **Project Type:** Bring your own method
