@@ -2,9 +2,9 @@
 # Plant Disease Detection Using Deep Learning
 
 **Course:** Applied Deep Learning   
-**Matriculation Number:** 12618839  
-**Student Name:** Mohab Osama Hassan Hassanin Eldemery  
-**Project Type:** Bring your own method
+**Student Name:** Mohab Osama Hassan Hassanin Eldemery
+**Student Number:** 12618839  
+  
 
 ## 1. Project Overview
 
