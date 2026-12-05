@@ -1,0 +1,31 @@
+{
+  "student_id": "12618839",
+  "dataset": "geraldmc/plantvillage-full",
+  "revision": "v0.1.0",
+  "quick_start": true,
+  "classes": 38,
+  "image_counts": {
+    "train": 4540,
+    "validation": 1130,
+    "test": 1140
+  },
+  "experiments": [
+    "no_aug",
+    "with_aug",
+    "fine_tuned"
+  ],
+  "validation_accuracy": {
+    "no_aug": 0.9141592979431152,
+    "with_aug": 0.8938053250312805,
+    "fine_tuned": 0.9407079815864563
+  },
+  "selected_model": "fine_tuned",
+  "test_accuracy": 0.9333333333333333,
+  "test_macro_f1": 0.9324835253300087,
+  "training_seconds": {
+    "no_aug": 770.0,
+    "with_aug": 787.3,
+    "fine_tuned": 567.8
+  },
+  "data_preparation_seconds": 149.7
+}
