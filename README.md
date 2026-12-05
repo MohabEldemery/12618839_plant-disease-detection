@@ -22,10 +22,11 @@ These are two examples of leaves from the datasets I worked with (not model pred
 <table>
   <tr>
     <td align="center">
-      <img src="images/bean_rust_example.jpg" width="250" alt="Bean rust example">
+      <img width="256" height="255" alt="bean_rust_example (1)" src="https://github.com/user-attachments/assets/faa7192c-bff1-4320-b2fe-3b09ba58827f" />
     </td>
     <td align="center">
-      <img src="images/apple_scab_example.jpg" width="250" alt="Apple scab example">
+      <img width="257" height="256" alt="apple_scab_example" src="https://github.com/user-attachments/assets/b546b069-bfc6-4f79-9d1a-d0b929d81ab2" />
+
     </td>
   </tr>
   <tr>
