@@ -1,6 +1,6 @@
 # Plant Disease Detection Using Deep Learning
 
-**Applied Deep Learning — Student project**  
+**Applied Deep Learning -**  
 **Student:** Mohab Osama Hassan Hassanin Eldemery  
 **Matriculation number:** 12618839
 
