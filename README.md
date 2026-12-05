@@ -8,7 +8,7 @@
 
 For this project, I wanted to learn how deep learning can be used to recognise plant diseases from pictures of leaves. The idea is quite simple: give a model a leaf photo and let it predict which plant and disease category the photo belongs to, or whether the leaf is healthy.
 
-I chose this topic because it is a practical example of image classification. It also gave me a chance to work with real image datasets instead of only following small tutorials. The project is for learning and demonstration, not for making a reliable diagnosis on a farm.
+I chose this topic because it is a practical example of image classification. It also gave me a chance to work with real image datasets instead of only following small tutorials. The project is for learning Deep-Learning concept from scratch.
 
 ## How I started
 
@@ -20,8 +20,11 @@ These are two examples of leaves from the datasets I worked with (not model pred
 
 <table>
   <tr>
-    <td align="center"><img src="images/bean_rust_example.jpg" alt="Bean leaf with rust from the Beans dataset" width="260" /></td>
-    <td align="center"><img src="images/apple_scab_example.jpg" alt="Apple leaf with scab from PlantVillage" width="260" /></td>
+    <td align="center"><img width="256" height="255" alt="bean_rust_example" src="https://github.com/user-attachments/assets/bb4c153a-a9d2-4fd5-8d0b-67926956a97b" /></td>
+
+    <td align="center"><img width="257" height="256" alt="apple_scab_example" src="https://github.com/user-attachments/assets/c1c52c38-f6ce-47dd-ba00-b1cedd1826fa" />
+</td>
+
   </tr>
   <tr>
     <td align="center"><sub>Beans: bean rust</sub></td>
