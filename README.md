@@ -64,7 +64,9 @@ This work helped me understand the difference between training a CNN from scratc
 - [Assignment 1](Assignment1/README.md) — my proposal, research references and original plan.
 - [Assignment 2](Assignment2/README.md) — the implementation, model choices, evaluation and discussion.
 - [Beans notebook](Assignment2/Beans_Disease_Detection.ipynb) — my first experiments on a smaller dataset.
-- [PlantVillage notebook](Assignment2/PlantVillage_Full_Mode.ipynb) — the main MobileNetV2 workflow.
+- [PlantVillage notebook_Full_Mode](Assignment2/PlantVillage_Full_Mode.ipynb) — the main MobileNetV2 workflow.
+- [PlantVillage notebook_Full_Mode](Assignment2/PlantVillage_Quick_Mode.ipynb) — the main MobileNetV2 workflow.
+
 - [Saved experiment files](Assignment2/Results/README.md) — reports and figures from the recorded runs.
 
 To try the PlantVillage experiment, open its notebook in Google Colab, choose `QUICK_START = True` or `False` in the settings cell, and run the notebook from the top. It needs an internet connection to download the dataset and pretrained weights. The full run is more demanding, so a GPU is useful if one is available.
