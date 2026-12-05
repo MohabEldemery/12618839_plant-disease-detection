@@ -7,7 +7,7 @@ This folder contains the results from my **Applied Deep Learning – Assignment 
 | Run | Training images | Validation images | Test images | Selected model | Test accuracy | Macro F1 |
 | --- | ---: | ---: | ---: | --- | ---: | ---: |
 | Quick start (`QUICK_START=True`) | 4,540 | 1,130 | 1,140 | Fine-tuned MobileNetV2 | 93.33% | 93.25% |
-| Full dataset (`QUICK_START=False`) | 34,741 | 8,615 | 10,948 | Fine-tuned MobileNetV2 | 71.47% | — |
+| Full dataset (`QUICK_START=False`) | 34,741 | 8,615 | 10,948 | Fine-tuned MobileNetV2 | 71.47% | 66.98% |
 
 The fine-tuned model had the highest validation accuracy in both runs. The full-dataset test accuracy was lower, so I have kept the two runs separate rather than treating the quick-start result as the final accuracy for all images.
 
