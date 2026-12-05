@@ -18,19 +18,22 @@ For **Assignment 2**, I first practised on the smaller **Beans dataset**. It has
 
 These are two examples of leaves from the datasets I worked with (not model predictions):
 
+
 <table>
   <tr>
-    <td align="center"><img width="256" height="255" alt="bean_rust_example" src="https://github.com/user-attachments/assets/bb4c153a-a9d2-4fd5-8d0b-67926956a97b" /></td>
-
-    <td align="center"><img width="257" height="256" alt="apple_scab_example" src="https://github.com/user-attachments/assets/c1c52c38-f6ce-47dd-ba00-b1cedd1826fa" />
-</td>
-
+    <td align="center">
+      <img src="images/bean_rust_example.jpg" width="250" alt="Bean rust example">
+    </td>
+    <td align="center">
+      <img src="images/apple_scab_example.jpg" width="250" alt="Apple scab example">
+    </td>
   </tr>
   <tr>
-    <td align="center"><sub>Beans: bean rust</sub></td>
-    <td align="center"><sub>PlantVillage: apple scab</sub></td>
+    <td align="center">Beans: bean rust</td>
+    <td align="center">PlantVillage: apple scab</td>
   </tr>
 </table>
+
 
 ## What I built
 
