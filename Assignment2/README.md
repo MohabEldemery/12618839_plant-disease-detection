@@ -176,6 +176,10 @@ The full experiment was slow on the available Colab CPU. I measured the runtime 
 
 These are **measured computer execution times**, not the total number of hours I personally spent reading, coding, debugging or writing.  Download and processing speeds can also change depending on the Colab session.
 
+### My working hours
+
+I estimate that I spent around 22 hours working on Assignment 2. This included about 4 hours preparing the datasets, 6 hours writing and debugging the code, 5 hours training and monitoring the models, 5 hours experimenting with fine-tuning and evaluating the results and investigation, and 2 hours testing and documenting the project. These are approximate hours based on my work breakdown, and they are separate from the Colab execution times shown above.
+
 Some problems I faced during the assignment were:
 
 - **Running time:** Training several versions without a GPU took hours in full mode, so I first used quick mode to make sure the complete workflow worked.
@@ -183,6 +187,8 @@ Some problems I faced during the assignment were:
 - **Splitting related images:** I used `leaf_id` grouping where possible, but incomplete identifiers mean the risk of closely related photos across splits is not completely solved.
 - **The full-data accuracy was unexpectedly low:** Fine-tuning helped, but the result was still much worse than quick mode. It showed me why a good small-sample score should not be presented as the final result.
 - **Augmentation did not automatically help:** My first idea was that random flips and rotations would always improve the model, but the validation results did not support that for this setup.
+
+
 
 ## 9. What I learned and what I would do next
 
