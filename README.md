@@ -65,7 +65,7 @@ This work helped me understand the difference between training a CNN from scratc
 - [Assignment 2](Assignment2/README.md) — the implementation, model choices, evaluation and discussion.
 - [Beans notebook](Assignment2/Beans_Disease_Detection.ipynb) — my first experiments on a smaller dataset.
 - [PlantVillage notebook_Full_Mode](Assignment2/PlantVillage_Full_Mode.ipynb) — the main MobileNetV2 workflow.
-- [PlantVillage notebook_Full_Mode](Assignment2/PlantVillage_Quick_Mode.ipynb) — the main MobileNetV2 workflow.
+- [PlantVillage notebook_Quick_Mode](Assignment2/PlantVillage_Quick_Mode.ipynb) — the main MobileNetV2 workflow.
 
 - [Saved experiment files](Assignment2/Results/README.md) — reports and figures from the recorded runs.
 
