@@ -47,9 +47,9 @@ I also made the PlantVillage notebook work in two modes using the `QUICK_START` 
 
 ## Difficulties and what I learned
 
-The biggest difficulty for me was moving from three Beans classes to 38 PlantVillage categories. It became harder to understand which diseases the model was confusing. Looking at individual predictions and the confusion matrix helped more than only looking at one accuracy number.
+The biggest difficulty for me was that I had no previous knowledge of deep learning. I first started with a small dataset called Beans, which helped me understand the basics of image classification. After that, I moved to the PlantVillage dataset, which was more challenging because it had 38 categories compared to only three in Beans. It became harder for me to understand which diseases the model was confusing. Looking at individual predictions and the confusion matrix helped me understand the mistakes better than just looking at the overall accuracy.
 
-Training time was another problem, especially when I ran the larger experiment without a GPU. Starting with smaller runs helped me find mistakes in the code before committing to longer training sessions. I also realised that **image augmentation is not guaranteed to improve a model**, so it needs to be tested rather than assumed.
+Training time was another problem, especially when I ran the larger experiment. Starting with smaller runs helped me find mistakes in the code before committing to longer training sessions. I also realised that **image augmentation is not guaranteed to improve a model**, so it needs to be tested rather than assumed.
 
 This work helped me understand the difference between training a CNN from scratch, using **transfer learning**, and **fine-tuning** a pretrained model. I also learned why it matters to select a model using validation data and keep the test set for a final check. I sometimes used an LLM to help explain unfamiliar code, investigate errors and improve the written documentation, but I checked the methods and recorded outputs in my notebooks.
 
@@ -65,4 +65,4 @@ To try the PlantVillage experiment, open its notebook in Google Colab, choose `Q
 
 ## What I would like to do next
 
-My next step is to turn the model into a small demonstration application where someone can upload a leaf image and see a predicted category. Before treating something like that as a practical tool, I would also need to test it on more varied photos taken outside the controlled dataset conditions.
+I am excited to move on to Part 3, where I plan to turn my trained model into a simple application that allows users to upload a leaf image and get a disease prediction. I look forward to learning how to build the application and testing the model with real-world photos to see how well it performs outside the PlantVillage dataset.
