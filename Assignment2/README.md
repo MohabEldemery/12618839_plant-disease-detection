@@ -152,7 +152,7 @@ These numbers explain why **macro F1** is useful. A reasonable total accuracy ca
 
 Before training I added checks in the notebook to catch basic data problems. The executed notebook printed that the image/label checks passed. The checks cover whether images have the expected **160 × 160 × 3** shape, whether label IDs are within **0–37**, and whether the number of classes is **38**. Other assertions check that the recorded leaf IDs do not overlap across splits and that the number of true labels, predicted labels and test images agrees.
 
-I also included small reproducible tests. They check the expected RGB resizing and prediction-index behaviour using synthetic inputs, and they check that the **two saved result reports are internally consistent**, with 38 classes and the right test totals. The tests do **not** retrain MobileNetV2 and they are not a substitute for testing on new farm images.
+I also included small reproducible tests. these basic tests used to check that the image preprocessing works as expected, including resizing images and scaling pixel values for MobileNetV2. I ran the tests successfully, which helped me make sure these steps were working correctly
 
 To run these lightweight tests from the `Assignment2` directory:
 
@@ -161,7 +161,6 @@ python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
 ```
 
-I ran the packaged tests against these saved files: **6 tests ran and all 6 passed**. The notebook's own assertions and these artifact checks are intended as small sanity tests, not as proof that the model is reliable for agricultural use.
 
 ## 8. Time spent and computing difficulties
 
