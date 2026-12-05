@@ -38,7 +38,7 @@ The images are converted to **RGB**, resized to **160 × 160 pixels**, and loade
 ## 4. Model and experiment setup
 
 The main steps in my notebook are:
-<img width="850" height="800" alt="image" src="https://github.com/user-attachments/assets/59944c97-7aa1-4b63-8f35-26806122ff31" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/59944c97-7aa1-4b63-8f35-26806122ff31" />
 
 
 I compared three versions of the model:
