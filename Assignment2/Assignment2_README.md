@@ -38,6 +38,7 @@ The images are converted to **RGB**, resized to **160 × 160 pixels**, and loade
 ## 4. Model and experiment setup
 
 The main steps in my notebook are:
+<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/59944c97-7aa1-4b63-8f35-26806122ff31" />
 
 ```text
 PlantVillage images and labels
@@ -117,11 +118,17 @@ The charts below were exported from the actual Colab results. They show validati
 
 **Quick mode — validation accuracy:**
 
-![Quick-mode validation accuracy across training epochs](results/quick_mode/validation_accuracy.png)
+
+<img width="1680" height="560" alt="validation_accuracy" src="https://github.com/user-attachments/assets/0d7316af-dc67-4553-bf0a-1948ec754ee8" />
 
 **Full mode — validation accuracy:**
 
-![Full-mode validation accuracy across training epochs](results/full_mode/validation_accuracy.png)
+
+<img width="1680" height="560" alt="validation_accuracy" src="https://github.com/user-attachments/assets/784fc12f-896c-4b3c-a22f-7ddc4efb9056" />
+
+
+
+
 
 ### Confusion matrices
 
@@ -129,11 +136,12 @@ The darker diagonal squares are the correctly predicted classes. Lighter squares
 
 **Quick-mode confusion matrix:**
 
-![Quick-mode confusion matrix for 38 plant and disease classes](results/quick_mode/confusion_matrix.png)
+<img width="2240" height="2100" alt="confusion_matrix" src="https://github.com/user-attachments/assets/253bea81-0576-4377-b954-2256717161b4" />
+
 
 **Full-mode confusion matrix:**
 
-![Full-mode confusion matrix for 38 plant and disease classes](results/full_mode/confusion_matrix.png)
+<img width="2240" height="2100" alt="confusion_matrix" src="https://github.com/user-attachments/assets/8d38a481-6e34-4532-84cc-fbcc92f254ed" />
 
 ### Examples of mistakes
 
@@ -141,11 +149,13 @@ I also saved example images where the predicted label did not match the true lab
 
 **Quick-mode incorrect predictions:**
 
-![Examples of incorrect quick-mode leaf classifications](results/quick_mode/wrong_predictions.png)
+<img width="1680" height="980" alt="wrong_predictions" src="https://github.com/user-attachments/assets/d3033127-c4c8-470a-bb2f-93dff3d34523" />
+
 
 **Full-mode incorrect predictions:**
 
-![Examples of incorrect full-mode leaf classifications](results/full_mode/wrong_predictions.png)
+<img width="1680" height="980" alt="wrong_predictions" src="https://github.com/user-attachments/assets/74eeaa73-e9f0-473d-8eef-fb22391d0e90" />
+
 
 ## 6. Which classes were difficult?
 
@@ -167,7 +177,7 @@ These numbers explain why **macro F1** is useful. A reasonable total accuracy ca
 
 Before training I added checks in the notebook to catch basic data problems. The executed notebook printed that the image/label checks passed. The checks cover whether images have the expected **160 × 160 × 3** shape, whether label IDs are within **0–37**, and whether the number of classes is **38**. Other assertions check that the recorded leaf IDs do not overlap across splits and that the number of true labels, predicted labels and test images agrees.
 
-I also included small reproducible tests in [`tests/test_pipeline_checks.py`](tests/test_pipeline_checks.py). They check the expected RGB resizing and prediction-index behaviour using synthetic inputs, and they check that the **two saved result reports are internally consistent**, with 38 classes and the right test totals. The tests do **not** retrain MobileNetV2 and they are not a substitute for testing on new farm images.
+I also included small reproducible tests. They check the expected RGB resizing and prediction-index behaviour using synthetic inputs, and they check that the **two saved result reports are internally consistent**, with 38 classes and the right test totals. The tests do **not** retrain MobileNetV2 and they are not a substitute for testing on new farm images.
 
 To run these lightweight tests from the `Assignment2` directory:
 
@@ -190,7 +200,7 @@ The full experiment was slow on the available Colab CPU. I measured the runtime 
 | Fine-tuning | 9 min 28 sec | 1 hr 10 min 53 sec |
 | **Total model-training time** | **about 35 min 25 sec** | **about 4 hr 43 min 30 sec** |
 
-These are **measured computer execution times**, not the total number of hours I personally spent reading, coding, debugging or writing. I kept a [`time_log.csv`](time_log.csv) based on the work breakdown I proposed in Assignment 1; the actual human-work hours need to be filled in from my own records rather than guessed. Download and processing speeds can also change depending on the Colab session.
+These are **measured computer execution times**, not the total number of hours I personally spent reading, coding, debugging or writing. based on the work breakdown will make;  Download and processing speeds can also change depending on the Colab session.
 
 Some problems I faced during the assignment were:
 
@@ -206,49 +216,22 @@ This assignment helped me understand transfer learning more clearly. I learned t
 
 The biggest lesson for me was that **one high accuracy figure is not enough**. When I examined the F1-scores for individual diseases, some classes were much harder than others. I also saw that results from a class-balanced quick sample cannot replace a proper full-data evaluation.
 
-If I had more time, I would try class weighting or a balanced sampling strategy for the full training data, train longer while monitoring validation loss, inspect the most confused tomato classes, and test a different augmentation strength. I would also evaluate photographs taken in real outdoor conditions. These are **possible next experiments**, not improvements already completed.
+If I had more time, I would try class weighting or a balanced sampling strategy for the full training data, train longer while monitoring validation loss, inspect the most confused classes, and test a different augmentation strength. I would also evaluate photographs taken in real outdoor conditions. These are **possible next experiments**, not improvements already completed.
 
-I used an LLM at a few points as help with understanding some TensorFlow/Keras code, checking possible debugging approaches, and improving the wording of this documentation. I checked the numerical results against the actual Colab outputs and saved result files.
+I used an LLM at a few points as help with understanding some TensorFlow/Keras code, checking possible debugging approaches, and improving the wording and documentation. I checked the numerical results against the actual Colab outputs and saved result files.
 
 ## 10. How to reproduce the experiment
 
 1. Open the PlantVillage `.ipynb` notebook in **Google Colab**. Keep the separately executed quick-mode and full-mode notebooks in this folder if you want to show both runs on GitHub.
-2. Install the packages using the notebook's first cell, or install [`requirements.txt`](requirements.txt) in a Python environment. The Colab run used TensorFlow **2.21.0**. Python **3.11** is a reasonable local choice; the exact Python minor version of the saved Colab session was not recorded.
+2. Install the packages using the notebook's first cell, or install requirements in a Python environment. The Colab run used TensorFlow **2.21.0**. Python **3.11** is a reasonable local choice; 
 3. In the settings section, set `QUICK_START = True` to run a smaller class-balanced sample, or `QUICK_START = False` to use all available images. **Rerun all cells from the top after changing this setting.**
-4. Use **Runtime → Run all**. The first run downloads the dataset and MobileNetV2 pretrained weights, so an internet connection is required. A GPU is recommended for the full mode, but the reported runs were on CPU.
+4. Use **Runtime → Run all**. The first run downloads the dataset and MobileNetV2 pretrained weights, so an internet connection is required. A GPU is recommended for the full mode.
 5. The notebook evaluates the best model on the held-out test images and writes `metrics.json`, `classification_report.txt`, `validation_accuracy.png`, `confusion_matrix.png` and `wrong_predictions.png` to `plantvillage_results/`. It saves the selected Keras model separately as `plantvillage_improved_model.keras` and can export the result folder as a ZIP.
 6. Compare outputs only within the same run. Do not mix the figures or metrics of quick and full mode. The copied evidence in this repository is labelled accordingly.
 
 The saved Keras model and the complete dataset are not included in this GitHub documentation because they can be large. The result files here are small enough to keep as evidence. This assignment focuses on the classification pipeline and evaluation, not on a deployed disease-diagnosis app.
 
-## 11. Repository files
-
-```text
-Assignment2/
-├── README.md
-├── requirements.txt
-├── time_log.csv
-├── tests/
-│   └── test_pipeline_checks.py
-├── results/
-│   ├── quick_mode/
-│   │   ├── metrics.json
-│   │   ├── classification_report.txt
-│   │   ├── validation_accuracy.png
-│   │   ├── confusion_matrix.png
-│   │   └── wrong_predictions.png
-│   └── full_mode/
-│       ├── metrics.json
-│       ├── classification_report.txt
-│       ├── validation_accuracy.png
-│       ├── confusion_matrix.png
-│       └── wrong_predictions.png
-└── [PlantVillage experiment notebook(s), uploaded separately]
-```
-
-The [quick-mode metrics](results/quick_mode/metrics.json) and [full-mode metrics](results/full_mode/metrics.json) contain the exact recorded image counts, validation results, training times, and test results. The notebooks contain the main model-training code and all execution steps.
-
-## 12. References
+## 11. References
 
 - PlantVillage dataset used in this experiment: [`geraldmc/plantvillage-full`](https://huggingface.co/datasets/geraldmc/plantvillage-full), revision `v0.1.0`.
 - Mohanty, S. P., Hughes, D. P., & Salathé, M. (2016). [Using Deep Learning for Image-Based Plant Disease Detection](https://doi.org/10.3389/fpls.2016.01419). *Frontiers in Plant Science*.
