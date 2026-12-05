@@ -146,7 +146,7 @@ The **full-data run** had more serious errors. Some examples from its class repo
 | Tomato — two-spotted spider mites | 0.12 | 336 |
 | Tomato — bacterial spot | 0.18 | 424 |
 
-These numbers explain why **macro F1** is useful. A reasonable total accuracy can hide classes that the model hardly recognises. The original, full classification reports will be saved in the report directory in the github
+These numbers explain why **macro F1** is useful. A reasonable total accuracy can hide classes that the model hardly recognises. The full classification results are saved in the Results folder
 
 ## 7. Checks and testing
 
@@ -175,7 +175,7 @@ The full experiment was slow on the available Colab CPU. I measured the runtime 
 | Fine-tuning | 9 min 28 sec | 1 hr 10 min 53 sec |
 | **Total model-training time** | **about 35 min 25 sec** | **about 4 hr 43 min 30 sec** |
 
-These are **measured computer execution times**, not the total number of hours I personally spent reading, coding, debugging or writing. based on the work breakdown will make;  Download and processing speeds can also change depending on the Colab session.
+These are **measured computer execution times**, not the total number of hours I personally spent reading, coding, debugging or writing.  Download and processing speeds can also change depending on the Colab session.
 
 Some problems I faced during the assignment were:
 
