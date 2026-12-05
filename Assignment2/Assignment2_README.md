@@ -38,33 +38,8 @@ The images are converted to **RGB**, resized to **160 × 160 pixels**, and loade
 ## 4. Model and experiment setup
 
 The main steps in my notebook are:
-<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/59944c97-7aa1-4b63-8f35-26806122ff31" />
+<img width="850" height="800" alt="image" src="https://github.com/user-attachments/assets/59944c97-7aa1-4b63-8f35-26806122ff31" />
 
-```text
-PlantVillage images and labels
-              |
-              v
-Original training portion -> group-aware train/validation split
-Original test portion ------------------------------------+
-              |                                           |
-              v                                           |
-Optional class-balanced sampling (quick mode only)        |
-              |                                           |
-              v                                           |
-Resize + RGB conversion + TensorFlow batches              |
-              |                                           |
-              v                                           |
-Pretrained MobileNetV2 + new 38-class output layer         |
-              |                                           |
-              v                                           |
-Compare models using validation accuracy                   |
-              |                                           |
-              v                                           |
-Select best model -> evaluate on held-out test <-----------+
-              |
-              v
-Save metrics, class report, plots, and wrong predictions
-```
 
 I compared three versions of the model:
 
