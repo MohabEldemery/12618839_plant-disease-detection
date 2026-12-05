@@ -19,6 +19,6 @@ The fine-tuned model had the highest validation accuracy in both runs. The full-
 - `wrong_predictions.png` – examples where the model predicted the wrong category.
 - `validation_accuracy.png` – validation accuracy during training and fine-tuning.
 
-These files are produced by the notebook. Each run should have its **own results folder**, because rerunning the notebook can overwrite files with the same names. The model (`plantvillage_improved_model.keras`) is saved separately from the result images and reports.
+These files are produced by the notebook. Each run should have its **own results folder**, which is saved separately from the result images and reports.
 
 The main assignment README explains the dataset preparation, training steps, what I learned, and the limitations in more detail.
