@@ -171,7 +171,7 @@ The **full-data run** had more serious errors. Some examples from its class repo
 | Tomato — two-spotted spider mites | 0.12 | 336 |
 | Tomato — bacterial spot | 0.18 | 424 |
 
-These numbers explain why **macro F1** is useful. A reasonable total accuracy can hide classes that the model hardly recognises. The original, full classification reports are saved in [`results/quick_mode/classification_report.txt`](results/quick_mode/classification_report.txt) and [`results/full_mode/classification_report.txt`](results/full_mode/classification_report.txt).
+These numbers explain why **macro F1** is useful. A reasonable total accuracy can hide classes that the model hardly recognises. The original, full classification reports will be saved in the report directory in the github
 
 ## 7. Checks and testing
 
@@ -239,4 +239,3 @@ The saved Keras model and the complete dataset are not included in this GitHub d
 
 ---
 
-This is a course experiment. The model was tested on PlantVillage data and should **not** be treated as a reliable diagnosis for plants in real growing conditions without further testing.
