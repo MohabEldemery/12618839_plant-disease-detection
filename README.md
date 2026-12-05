@@ -26,7 +26,6 @@ These are two examples of leaves from the datasets I worked with (not model pred
     </td>
     <td align="center">
       <img width="257" height="256" alt="apple_scab_example" src="https://github.com/user-attachments/assets/b546b069-bfc6-4f79-9d1a-d0b929d81ab2" />
-
     </td>
   </tr>
   <tr>
